@@ -1,0 +1,24 @@
+# Build artifacts
+.gradle
+target/
+build/
+out/
+*.jar
+
+# IntelliJ
+.idea
+*.iml
+
+# OS
+Thumbs.db
+
+# Git
+.git
+.gitignore
+
+# Logs and reports
+*.log
+test-output/
+reports/
+
+docker-compose.yml
